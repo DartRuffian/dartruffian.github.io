@@ -1,0 +1,108 @@
+* {
+    --cl-black:         hsl(140, 1%, 6%);
+    --cl-gray-0:        hsl(140, 2%, 8%);
+    --cl-gray-1:        hsl(140, 2%, 12%);
+    --cl-gray-2:        hsl(140, 4%, 16%);
+    --cl-gray-3:        hsl(140, 4%, 24%);
+    --cl-gray-4:        hsl(140, 4%, 36%);
+    --cl-gray-5:        hsl(140, 4%, 44%);
+    --cl-gray-6:        hsl(80, 8%, 52%);
+    --cl-gray-7:        hsl(70, 8%, 58%);
+    --cl-gray-8:        hsl(60, 16%, 66%);
+    --cl-gray-9:        hsl(40, 32%, 78%);
+    --cl-gray-10:       hsl(30, 32%, 84%);
+    --cl-white:         hsl(26, 64%, 88%);
+    --cl-red:           hsl(4, 83%, 67%);
+    --cl-red-light:     hsl(4, 75%, 75%);
+    --cl-orange:        hsl(26, 84%, 62%);
+    --cl-orange-light:  hsl(26, 84%, 74%);
+    --cl-yellow:        hsl(37, 80%, 69%);
+    --cl-green:         hsl(120, 41%, 64%);
+    --cl-green-light:   hsl(120, 42%, 75%);
+    --cl-cyan:          hsl(160, 41%, 64%);
+    --cl-cyan-light:    hsl(160, 32%, 75%);
+    --cl-blue:          hsl(200, 55%, 64%);
+    --cl-blue-light:    hsl(201, 55%, 80%);
+    --cl-magenta:       hsl(320, 59%, 72%);
+    --cl-magenta-light: hsl(320, 61%, 80%);
+
+    border-radius: 0px;
+}
+
+/* Easy color classes */
+.color_magenta { color: var(--cl-magenta); }
+
+body {
+    margin: 5vh 10vw 5vh 10vw;
+    font-family: "Iosevka", "Roboto Mono", monospace;
+    background-color: var(--cl-black);
+    color: var(--cl-white);
+}
+
+h2 {
+    margin-top: 2em;
+}
+
+a:link {
+    color: var(--cl-orange);
+    border: 2px solid var(--cl-orange);
+    padding: 4px 8px;
+    text-decoration: none;
+    margin-bottom: 0.5em;
+    line-height: 240%;
+}
+a:visited, a:active {
+    color: var(--cl-green);
+}
+a:hover {
+    color: var(--cl-black);
+    background-color: var(--cl-magenta);
+    border: 2px solid #0000;
+}
+
+.block {
+    background-color: var(--cl-gray-0);
+    border: 2px solid var(--cl-gray-2);
+    padding: 16px 32px;
+    margin-bottom: 0.75em;
+}
+
+.entries {
+    padding: 1em;
+    margin-bottom: 0.5em;
+}
+
+.subtitle summary {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--cl-white);
+    border: 2px solid #0000;
+    border-bottom-color: var(--cl-gray-2);
+    padding: 16px;
+    text-decoration: none;
+    margin-bottom: 0.5em;
+}
+
+.subtitle summary:hover {
+    border-color: var(--cl-orange);
+}
+
+.subtitle:open summary {
+    border-color: var(--cl-orange);
+}
+
+details {
+    margin-bottom: 1em;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+.inlineimg {
+    display: inline-block;
+}
+.inlineimg svg {
+    display: inline-block;
+    vertical-align: middle;
+}
