@@ -32,6 +32,10 @@
 /* Easy color classes */
 .color_magenta { color: var(--cl-magenta); }
 
+::selection {
+    background-color: var(--cl-gray-5);
+}
+
 body {
     margin: 5vh 10vw 5vh 10vw;
     font-family: "Iosevka", "Roboto Mono", monospace;
