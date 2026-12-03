@@ -11,7 +11,7 @@ function updateTimezone() {
     if (minutes < 10) {
         minutes = "0" + minutes;
     }
-    timezone.textContent = `> My 12:00 PM (CST) is your ${hours}:${minutes}`
+    timezone.textContent = `> My 12:00 PM (CST) is your ${hours}:${minutes}.`
 }
 
 updateTimezone();
