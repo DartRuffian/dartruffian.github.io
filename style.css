@@ -111,3 +111,12 @@ p {
     display: inline-block;
     vertical-align: middle;
 }
+
+nav ol {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.navitem {
+    display: inline-block;
+}
