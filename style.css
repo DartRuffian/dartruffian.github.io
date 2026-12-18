@@ -104,6 +104,10 @@ p {
     overflow-wrap: break-word;
 }
 
+hr {
+    color: var(--cl-gray-2);
+}
+
 .inlineimg {
     display: inline-block;
 }
@@ -119,4 +123,12 @@ nav ol {
 
 .navitem {
     display: inline-block;
+}
+
+.dw-toon {
+    max-width: 20%;
+}
+
+.dw-trinket {
+    max-width: 10%;
 }
