@@ -18,23 +18,36 @@ function createNavbar() {
     const navbar = document.getElementById("navbar");
     if (!navbar) { return };
 
-    const list = document.createElement("ol");
-    navbar.appendChild(list);
-
     const links = [
         ["home", "index.html"],
         ["interests", "interests.html"]
     ];
     for (let link of links) {
-        const item = document.createElement("li");
-        item.classList.add("navitem");
-        const anchor = document.createElement("a");
-        anchor.innerText = link[0];
-        anchor.href = link[1];
-        list.appendChild(document.createTextNode("\n"));
-        item.appendChild(anchor);
-        list.appendChild(item);
+        const item = document.createElement("a");
+        item.innerText = link[0];
+        item.href = link[1];
+        navbar.appendChild(document.createTextNode("\n"));
+        navbar.appendChild(item);
     }
+
+    navbar.appendChild(document.createTextNode("\n"));
+    const dropdown = document.createElement("div");
+    dropdown.classList.add("dropdown-menu");
+    navbar.appendChild(dropdown);
+
+    const button = document.createElement("button");
+    button.innerText = "dandy's world";
+    button.classList.add("dropdown-button");
+    dropdown.appendChild(button);
+
+    const content = document.createElement("div");
+    content.classList.add("dropdown-content");
+    dropdown.appendChild(content);
+
+    const loadouts = document.createElement("a");
+    loadouts.innerText = "loadouts";
+    loadouts.href = "./dandys-world/loadouts.html";
+    content.appendChild(loadouts);
 }
 
 updateTimezone();

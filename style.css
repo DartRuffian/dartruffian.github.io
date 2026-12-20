@@ -28,6 +28,7 @@
     --cl-magenta-light:     hsl(320, 61%, 80%);
 
     border-radius: 0px;
+    font-family: "Iosevka", "Roboto Mono", monospace;
 }
 
 /* Easy color classes */
@@ -39,7 +40,6 @@
 
 body {
     margin: 5vh 10vw 5vh 10vw;
-    font-family: "Iosevka", "Roboto Mono", monospace;
     background-color: var(--cl-black);
     color: var(--cl-white);
 }
@@ -116,13 +116,35 @@ hr {
     vertical-align: middle;
 }
 
-nav ol {
-    list-style-type: none;
-    padding-left: 0;
+.dropdown-menu {
+    display: inline;
+}
+.dropdown-menu:hover .dropdown-content {
+    display: block;
+    position: relative;
 }
 
-.navitem {
-    display: inline-block;
+.dropdown-button {
+    color: var(--cl-orange);
+    background-color: transparent;
+    font-size: 16px;
+    border: 2px solid var(--cl-orange);
+    padding: 4px 8px;
+    text-decoration: none;
+    margin-bottom: 0.5em;
+    cursor: pointer;
+}
+
+.dropdown-button:hover {
+    color: var(--cl-black);
+    background-color: var(--cl-magenta);
+    border: 2px solid #0000;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    z-index: 1;
 }
 
 .dw-toon {
