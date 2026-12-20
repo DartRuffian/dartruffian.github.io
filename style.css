@@ -116,6 +116,27 @@ hr {
     vertical-align: middle;
 }
 
+nav {
+    overflow: hidden;
+}
+
+nav * {
+    text-align: left;
+    margin: 0 10px 0 0 !important;
+}
+
+nav a {
+    /* height: 1em; */
+    vertical-align: top;
+    float: left;
+    line-height: normal !important;
+}
+
+.dropdown-menu {
+    float: left;
+    overflow: hidden;
+}
+
 .dropdown-menu {
     display: inline;
 }
@@ -131,8 +152,9 @@ hr {
     border: 2px solid var(--cl-orange);
     padding: 4px 8px;
     text-decoration: none;
-    margin-bottom: 0.5em;
+    /* margin-bottom: 0.5em; */
     cursor: pointer;
+    margin: 0 !important;
 }
 
 .dropdown-button:hover {

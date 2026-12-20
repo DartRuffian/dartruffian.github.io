@@ -20,34 +20,43 @@ function createNavbar() {
 
     const links = [
         ["home", "index.html"],
-        ["interests", "interests.html"]
+        ["interests", "interests.html"],
+        ["dandy's world", [
+            ["loadouts", "dandys-world/loadouts.html"]
+        ]]
     ];
     for (let link of links) {
-        const item = document.createElement("a");
-        item.innerText = link[0];
-        item.href = link[1];
-        navbar.appendChild(document.createTextNode("\n"));
-        navbar.appendChild(item);
+        if (typeof(link[1]) === "string") {
+            const item = document.createElement("a");
+            item.innerText = link[0];
+            item.href = `/${link[1]}`;
+            navbar.appendChild(document.createTextNode("\n"));
+            navbar.appendChild(item);
+        } else {
+            const dropdown = document.createElement("div");
+            dropdown.classList.add("dropdown-menu");
+            navbar.appendChild(dropdown);
+
+            const button = document.createElement("button");
+            button.innerText = link[0];
+            button.classList.add("dropdown-button");
+            dropdown.appendChild(button);
+
+            const content = document.createElement("div");
+            content.classList.add("dropdown-content");
+            dropdown.appendChild(content);
+
+            for (let sublink of link[1]) {
+                const subitem = document.createElement("a");
+                subitem.innerText = sublink[0];
+                subitem.href = `/${sublink[1]}`;
+                content.appendChild(subitem);
+                content.appendChild(document.createElement("br"));
+            }
+        }
     }
 
     navbar.appendChild(document.createTextNode("\n"));
-    const dropdown = document.createElement("div");
-    dropdown.classList.add("dropdown-menu");
-    navbar.appendChild(dropdown);
-
-    const button = document.createElement("button");
-    button.innerText = "dandy's world";
-    button.classList.add("dropdown-button");
-    dropdown.appendChild(button);
-
-    const content = document.createElement("div");
-    content.classList.add("dropdown-content");
-    dropdown.appendChild(content);
-
-    const loadouts = document.createElement("a");
-    loadouts.innerText = "loadouts";
-    loadouts.href = "./dandys-world/loadouts.html";
-    content.appendChild(loadouts);
 }
 
 updateTimezone();
